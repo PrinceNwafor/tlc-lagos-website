@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="Gallery of services, breakthrough nights, outreach and testimonies at The Liberty Church Lagos." />
+  <meta name="theme-color" content="#173A6B" />
+  <title>Gallery — The Liberty Church Lagos</title>
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* Lightbox */
+    .lightbox {
+      position: fixed; inset: 0; z-index: 2000;
+      background: rgba(8, 16, 32, 0.92);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: var(--space-5);
+    }
+    .lightbox--open { display: flex; }
+    .lightbox img {
+      max-width: 100%;
+      max-height: 92vh;
+      border-radius: var(--radius-lg);
+      box-shadow: 0 24px 60px rgba(0,0,0,0.5);
+    }
+    .lightbox__close {
+      position: absolute;
+      top: var(--space-5);
+      right: var(--space-5);
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.15);
+      color: white;
+      font-size: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .gallery-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: var(--space-8);
+      justify-content: center;
+    }
+  </style>
+</head>
+<body data-active="gallery">
+  <div id="nav-mount"></div>
+
+  <main>
+
+    <div class="page-hero">
+      <div class="page-hero__inner">
+        <span class="page-hero__label">Moments &amp; Memories</span>
+        <h1 class="page-hero__title">Gallery</h1>
+        <p class="page-hero__subtitle">
+          From Sunday services to Breakthrough Nights, outreach to testimonies &mdash;
+          glimpses of God moving at The Liberty Church Lagos.
+        </p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+
+        <!-- Tabs -->
+        <div class="gallery-tabs reveal">
+          <button class="filter-btn filter-active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="services">Sunday Services</button>
+          <button class="filter-btn" data-filter="breakthrough">Breakthrough Night</button>
+          <button class="filter-btn" data-filter="testimonies">Testimonies &amp; Recap</button>
+          <button class="filter-btn" data-filter="pastors">Our Pastors</button>
+        </div>
+
+        <!-- Gallery grid -->
+        <div class="gallery-grid reveal">
+
+          <div class="gallery-item" data-category="breakthrough">
+            <img src="assets/images/service-1.jpg" alt="Lagos Breakthrough Night" loading="lazy" />
+            <div class="gallery-item__overlay"><div class="gallery-item__label">Lagos Breakthrough Night</div></div>
+          </div>
+          <div class="gallery-item" data-category="services">
+            <img src="assets/images/service-2.jpg" alt="Power Sunday at TLC Lagos" loading="lazy" />
+            <div class="gallery-item__overlay"><div class="gallery-item__label">Power Sunday</div></div>
+          </div>
+          <div class="gallery-item" data-category="services">
+            <img src="assets/images/service-3.jpg" alt="Sunday Worship" loading="lazy" />
+            <div class="gallery-item__overlay"><div class="gallery-item__label">Sunday Worship</div></div>
+          </div>
+          <div class="gallery-item" data-category="services">
+            <img src="assets/images/service-4.jpg" alt="In His Presence" loading="lazy" />
+            <div class="gallery-item__overlay"><div class="gallery-item__label">In His Presence</div></div>
+          </div>
+          <div class="gallery-item" data-category="services">
+            <img src="assets/images/service-5.jpg" alt="Worship gathering" loading="lazy" />
+            <div class="gallery-item__overlay"><div class="gallery-item__label">Worship Gathering</div></div>
+          </div>
+          <div class="gallery-item" data-category="pastors">
+            <img src="assets/pastors/pastor-1.jpg" alt="Dr. Sola Fola-Alade" loading="lazy" />
+            <div class="gallery-item__overlay"><div class="gallery-item__label">Dr. Sola Fola-Alade</div></div>
+          </div>
+          <div class="gallery-item" data-category="testimonies">
+            <img src="assets/pastors/pastor-2.jpg" alt="Sermon Recap" loading="lazy" />
+            <div class="gallery-item__overlay"><div class="gallery-item__label">Sermon Recap</div></div>
+          </div>
+          <div class="gallery-item" data-category="breakthrough">
+            <img src="assets/pastors/pastor-3.jpg" alt="Breakthrough Night Lagos" loading="lazy" />
+            <div class="gallery-item__overlay"><div class="gallery-item__label">Breakthrough Night</div></div>
+          </div>
+          <div class="gallery-item" data-category="pastors">
+            <img src="assets/pastors/pastor-4.jpg" alt="Sunday teaching" loading="lazy" />
+            <div class="gallery-item__overlay"><div class="gallery-item__label">Sunday Teaching</div></div>
+          </div>
+
+        </div>
+
+        <!-- Testimony quotes -->
+        <div class="reveal" style="margin-top: var(--space-16);">
+          <div class="section-header section-header--center">
+            <span class="section-header__label">Voices of Liberty</span>
+            <h2 class="section-header__title">Testimonies</h2>
+            <p class="section-header__desc">Stories from our family of what God is doing at TLC Lagos.</p>
+          </div>
+
+          <div class="grid grid-3">
+            <div class="testimonial">
+              <p class="testimonial__text">"I came carrying years of fear. After one Breakthrough Night, I knew I had been set free. The peace has not left me since."</p>
+              <div class="testimonial__author"><div class="testimonial__avatar-placeholder">B</div><div><div class="testimonial__name">Bukola A.</div><div class="testimonial__role">Lagos</div></div></div>
+            </div>
+            <div class="testimonial">
+              <p class="testimonial__text">"The teaching is deep but accessible. Dr. Sola breaks the Word in a way that makes you say, 'I can actually live this.'"</p>
+              <div class="testimonial__author"><div class="testimonial__avatar-placeholder">K</div><div><div class="testimonial__name">Kunle M.</div><div class="testimonial__role">Liberty Family</div></div></div>
+            </div>
+            <div class="testimonial">
+              <p class="testimonial__text">"My family found a home at TLC. Our marriage is stronger, our kids love church, and we are growing together."</p>
+              <div class="testimonial__author"><div class="testimonial__avatar-placeholder">F</div><div><div class="testimonial__name">The Faleyimu Family</div><div class="testimonial__role">Members</div></div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lightbox-close" aria-label="Close">✕</button>
+    <img src="" alt="" id="lightbox-img" />
+  </div>
+
+  <div id="footer-mount"></div>
+  <script src="js/partials.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Gallery filter
+    const filterButtons = document.querySelectorAll('.gallery-tabs .filter-btn');
+    const galleryItems = document.querySelectorAll('.gallery-item');
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const f = btn.dataset.filter;
+        filterButtons.forEach(b => b.classList.remove('filter-active'));
+        btn.classList.add('filter-active');
+        galleryItems.forEach(item => {
+          item.style.display = (f === 'all' || item.dataset.category === f) ? '' : 'none';
+        });
+      });
+    });
+
+    // Lightbox
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxClose = document.getElementById('lightbox-close');
+    galleryItems.forEach(item => {
+      item.addEventListener('click', () => {
+        const img = item.querySelector('img');
+        if (img) {
+          lightboxImg.src = img.src;
+          lightboxImg.alt = img.alt;
+          lightbox.classList.add('lightbox--open');
+        }
+      });
+    });
+    function closeLightbox() {
+      lightbox.classList.remove('lightbox--open');
+      lightboxImg.src = '';
+    }
+    lightboxClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLightbox(); });
+  </script>
+</body>
+</html>

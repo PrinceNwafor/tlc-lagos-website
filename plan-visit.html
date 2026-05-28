@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="Plan your first visit to The Liberty Church Lagos. We will be expecting you." />
+  <meta name="theme-color" content="#173A6B" />
+  <title>Plan a Visit — The Liberty Church Lagos</title>
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-active="">
+  <div id="nav-mount"></div>
+
+  <main>
+
+    <div class="page-hero">
+      <div class="page-hero__inner">
+        <span class="page-hero__label">Your First Step</span>
+        <h1 class="page-hero__title">Plan Your Visit</h1>
+        <p class="page-hero__subtitle">
+          We can't wait to meet you. Let us know you're coming and we will be ready to welcome you personally.
+        </p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="two-col">
+          <div class="reveal">
+            <span class="section-header__label">What to Expect</span>
+            <h2 style="margin-bottom: 16px;">Your First Sunday at TLC Lagos</h2>
+            <div class="divider-rainbow divider-rainbow--left"></div>
+            <p style="margin-bottom: 28px; font-size: 16px; line-height: 1.8; color: var(--color-text-soft);">
+              Walking into a new church can feel intimidating. We get it. Here's exactly what your first
+              Sunday with us will look like &mdash; no surprises, just a warm family ready to meet you.
+            </p>
+
+            <div class="visit-step">
+              <div class="visit-step__number">1</div>
+              <div class="visit-step__content">
+                <h3 class="visit-step__title">Arrive Early</h3>
+                <p class="visit-step__desc">Service begins at 10:00am WAT. Arrive 15 minutes early to grab a seat and meet our team.</p>
+              </div>
+            </div>
+            <div class="visit-step">
+              <div class="visit-step__number">2</div>
+              <div class="visit-step__content">
+                <h3 class="visit-step__title">A Warm Welcome</h3>
+                <p class="visit-step__desc">Look out for our hospitality team in branded shirts &mdash; they will help you get settled.</p>
+              </div>
+            </div>
+            <div class="visit-step">
+              <div class="visit-step__number">3</div>
+              <div class="visit-step__content">
+                <h3 class="visit-step__title">Worship &amp; the Word</h3>
+                <p class="visit-step__desc">Spirit-filled worship followed by powerful teaching from Dr. Sola or one of our pastors.</p>
+              </div>
+            </div>
+            <div class="visit-step">
+              <div class="visit-step__number">4</div>
+              <div class="visit-step__content">
+                <h3 class="visit-step__title">Stay &amp; Connect</h3>
+                <p class="visit-step__desc">After service, meet our team, grab refreshments, and let us pray with you if you'd like.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap">
+            <h3 style="margin-bottom: 8px;">Let Us Know You're Coming</h3>
+            <p style="font-size: 14px; color: var(--color-muted); margin-bottom: 24px;">We'll send you a quick guide and a friendly note before Sunday.</p>
+            <form id="visit-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="v-fname">First Name</label>
+                  <input type="text" id="v-fname" class="form-input" placeholder="Your first name" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="v-lname">Last Name</label>
+                  <input type="text" id="v-lname" class="form-input" placeholder="Your last name" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="v-email">Email</label>
+                <input type="email" id="v-email" class="form-input" placeholder="you@email.com" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="v-phone">Phone (optional)</label>
+                <input type="tel" id="v-phone" class="form-input" placeholder="+234 ..." />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="v-coming">Coming With</label>
+                <select id="v-coming" class="form-select">
+                  <option>Just me</option>
+                  <option>With my partner</option>
+                  <option>With my family</option>
+                  <option>With friends</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="v-msg">Anything we should know?</label>
+                <textarea id="v-msg" class="form-textarea" placeholder="Specific prayer points, accessibility needs, questions..."></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary btn--full btn--lg">Save My Spot →</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-mount"></div>
+  <script src="js/partials.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

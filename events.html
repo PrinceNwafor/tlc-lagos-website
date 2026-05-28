@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="Upcoming events at The Liberty Church Lagos — Power Sundays, Breakthrough Nights, outreach, and more." />
+  <meta name="theme-color" content="#173A6B" />
+  <title>Events — The Liberty Church Lagos</title>
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-active="events">
+  <div id="nav-mount"></div>
+
+  <main>
+
+    <div class="page-hero">
+      <div class="page-hero__inner">
+        <span class="page-hero__label">What's Coming</span>
+        <h1 class="page-hero__title">Upcoming Events</h1>
+        <p class="page-hero__subtitle">
+          From Sunday gatherings to Breakthrough Nights &mdash; there is always something happening at TLC Lagos.
+        </p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+
+        <!-- Filters -->
+        <div style="display:flex; flex-wrap:wrap; gap: 8px; margin-bottom: var(--space-10);" class="reveal">
+          <button class="filter-btn filter-active" data-filter="all">All Events</button>
+          <button class="filter-btn" data-filter="service">Sundays</button>
+          <button class="filter-btn" data-filter="breakthrough">Breakthrough</button>
+          <button class="filter-btn" data-filter="outreach">Outreach</button>
+          <button class="filter-btn" data-filter="conference">Conferences</button>
+        </div>
+
+        <!-- Events list -->
+        <div style="display:flex; flex-direction:column; gap: var(--space-3);" class="reveal">
+
+          <div class="event-card" data-category="service">
+            <div class="event-card__date"><div class="event-card__day">--</div><div class="event-card__month">Sun</div></div>
+            <div class="event-card__body">
+              <div class="event-card__title">Power Sunday Service</div>
+              <div class="event-card__meta"><span>🕙 10:00am WAT</span><span>📍 TLC Lagos</span><span>👤 Dr. Sola Fola-Alade</span></div>
+            </div>
+            <a href="contact.html" class="btn btn--primary btn--sm">Details</a>
+          </div>
+
+          <div class="event-card" data-category="breakthrough">
+            <div class="event-card__date"><div class="event-card__day">--</div><div class="event-card__month">Fri</div></div>
+            <div class="event-card__body">
+              <div class="event-card__title">Lagos Breakthrough Night</div>
+              <div class="event-card__meta"><span>🕖 7:00pm WAT</span><span>📍 Main Auditorium</span><span>🔥 Power-filled night of worship</span></div>
+            </div>
+            <a href="contact.html" class="btn btn--secondary btn--sm">RSVP</a>
+          </div>
+
+          <div class="event-card" data-category="outreach">
+            <div class="event-card__date"><div class="event-card__day">--</div><div class="event-card__month">Sat</div></div>
+            <div class="event-card__body">
+              <div class="event-card__title">Liberty Outreach Day</div>
+              <div class="event-card__meta"><span>🕘 9:00am WAT</span><span>📍 Across Lagos</span><span>🤝 Loving our city</span></div>
+            </div>
+            <a href="contact.html" class="btn btn--secondary btn--sm">Volunteer</a>
+          </div>
+
+          <div class="event-card" data-category="service">
+            <div class="event-card__date"><div class="event-card__day">--</div><div class="event-card__month">Sun</div></div>
+            <div class="event-card__body">
+              <div class="event-card__title">Sunday Worship Service</div>
+              <div class="event-card__meta"><span>🕙 10:00am WAT</span><span>📍 TLC Lagos</span></div>
+            </div>
+            <a href="plan-visit.html" class="btn btn--secondary btn--sm">Plan a Visit</a>
+          </div>
+
+          <div class="event-card" data-category="conference">
+            <div class="event-card__date"><div class="event-card__day">--</div><div class="event-card__month">TBA</div></div>
+            <div class="event-card__body">
+              <div class="event-card__title">Liberty Leaders Conference</div>
+              <div class="event-card__meta"><span>🕘 Full day</span><span>📍 Lagos venue TBA</span><span>👑 Leadership training</span></div>
+            </div>
+            <a href="contact.html" class="btn btn--secondary btn--sm">Notify Me</a>
+          </div>
+
+          <div class="event-card" data-category="conference">
+            <div class="event-card__date"><div class="event-card__day">--</div><div class="event-card__month">TBA</div></div>
+            <div class="event-card__body">
+              <div class="event-card__title">Marriage Enrichment Workshop</div>
+              <div class="event-card__meta"><span>🕙 10:00am – 3:00pm</span><span>📍 TLC Lagos</span><span>💍 For couples</span></div>
+            </div>
+            <a href="contact.html" class="btn btn--secondary btn--sm">Register</a>
+          </div>
+
+        </div>
+
+        <div style="text-align: center; margin-top: var(--space-10); padding: var(--space-6); background: var(--color-warm); border-radius: var(--radius-xl);" class="reveal">
+          <p style="color: var(--color-text-soft); margin-bottom: 12px;">For exact dates and venue updates, follow our Instagram.</p>
+          <a href="https://www.instagram.com/tlchurchlondon" target="_blank" rel="noopener" class="btn btn--primary">@tlchurchlondon</a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-mount"></div>
+  <script src="js/partials.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

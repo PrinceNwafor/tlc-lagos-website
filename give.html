@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="Give to The Liberty Church Lagos. Your generosity changes lives in Lagos and beyond." />
+  <meta name="theme-color" content="#173A6B" />
+  <title>Give — The Liberty Church Lagos</title>
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .giving-options {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: var(--space-3);
+      margin-bottom: var(--space-5);
+    }
+    @media (min-width: 640px) { .giving-options { grid-template-columns: repeat(4, 1fr); } }
+    .giving-amount {
+      padding: var(--space-4) var(--space-3);
+      border: 2px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      text-align: center;
+      cursor: pointer;
+      transition: all var(--transition-fast);
+      background: white;
+    }
+    .giving-amount:hover, .giving-amount--active {
+      border-color: var(--color-accent);
+      background: var(--color-accent-subtle);
+    }
+    .giving-amount__value {
+      font-family: var(--font-heading);
+      font-size: var(--text-xl);
+      color: var(--color-primary);
+      font-weight: 700;
+    }
+    .giving-amount__label {
+      font-size: var(--text-xs);
+      color: var(--color-muted);
+      margin-top: 2px;
+    }
+    .freq-toggle {
+      display: inline-flex;
+      background: var(--color-warm);
+      padding: 4px;
+      border-radius: var(--radius-full);
+      margin-bottom: var(--space-6);
+    }
+    .freq-btn {
+      padding: var(--space-2) var(--space-5);
+      border-radius: var(--radius-full);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--color-text-soft);
+      cursor: pointer;
+      transition: all var(--transition-fast);
+    }
+    .freq-btn--active {
+      background: var(--color-primary);
+      color: white;
+    }
+  </style>
+</head>
+<body data-active="">
+  <div id="nav-mount"></div>
+
+  <main>
+
+    <div class="page-hero">
+      <div class="page-hero__inner">
+        <span class="page-hero__label">Generosity</span>
+        <h1 class="page-hero__title">Your Giving Changes Lives</h1>
+        <p class="page-hero__subtitle">
+          Partner with us. Every gift helps us reach Lagos and beyond with the liberating gospel of Christ.
+        </p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container container--narrow">
+        <div style="background: white; border-radius: var(--radius-2xl); padding: var(--space-6); box-shadow: var(--shadow-lg); border: 1px solid var(--color-border-light);" class="reveal">
+
+          <div style="text-align: center;">
+            <div class="freq-toggle">
+              <button class="freq-btn freq-btn--active">One-time</button>
+              <button class="freq-btn">Monthly</button>
+            </div>
+          </div>
+
+          <h3 style="margin-bottom: 12px; text-align: center;">Choose an Amount</h3>
+          <div class="giving-options">
+            <div class="giving-amount" data-amount="5000"><div class="giving-amount__value">₦5,000</div><div class="giving-amount__label">Seed of faith</div></div>
+            <div class="giving-amount giving-amount--active" data-amount="10000"><div class="giving-amount__value">₦10,000</div><div class="giving-amount__label">Partner</div></div>
+            <div class="giving-amount" data-amount="25000"><div class="giving-amount__value">₦25,000</div><div class="giving-amount__label">Sustainer</div></div>
+            <div class="giving-amount" data-amount="50000"><div class="giving-amount__value">₦50,000</div><div class="giving-amount__label">Builder</div></div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="custom-amount">Or enter a custom amount</label>
+            <input type="number" id="custom-amount" class="form-input" placeholder="₦" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="g-fund">Designation</label>
+            <select id="g-fund" class="form-select">
+              <option>General Fund</option>
+              <option>Outreach Lagos</option>
+              <option>Building Fund</option>
+              <option>Tithes &amp; Offerings</option>
+              <option>Missions</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="g-name">Full Name</label>
+              <input type="text" id="g-name" class="form-input" placeholder="Your name" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="g-email">Email</label>
+              <input type="email" id="g-email" class="form-input" placeholder="you@email.com" />
+            </div>
+          </div>
+          <button type="submit" class="btn btn--rainbow btn--full btn--lg">Give Now →</button>
+
+          <p style="font-size: 12px; color: var(--color-muted); text-align: center; margin-top: 14px;">All transactions are secure. For bank transfer details, please contact our finance team.</p>
+        </div>
+
+        <div id="why" style="margin-top: var(--space-12);" class="reveal">
+          <div class="section-header section-header--center">
+            <span class="section-header__label">The Impact</span>
+            <h2 class="section-header__title">Where Your Gift Goes</h2>
+          </div>
+          <div class="grid grid-3">
+            <div class="ministry-card"><div class="ministry-card__icon">🌍</div><h3 class="ministry-card__title">Outreach</h3><p class="ministry-card__desc">Feeding, prayer and practical help across Lagos communities.</p></div>
+            <div class="ministry-card"><div class="ministry-card__icon">📖</div><h3 class="ministry-card__title">Teaching</h3><p class="ministry-card__desc">Free resources, books and sermons distributed widely.</p></div>
+            <div class="ministry-card"><div class="ministry-card__icon">🏛️</div><h3 class="ministry-card__title">Building</h3><p class="ministry-card__desc">Growing our gathering spaces to host more people in worship.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-mount"></div>
+  <script src="js/partials.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

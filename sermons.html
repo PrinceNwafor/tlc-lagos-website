@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="Watch the latest sermons from The Liberty Church Lagos with Dr. Sola Fola-Alade and Pastor Bimbo Fola-Alade." />
+  <meta name="theme-color" content="#173A6B" />
+  <title>Sermons — The Liberty Church Lagos</title>
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-active="sermons">
+  <div id="nav-mount"></div>
+
+  <main>
+
+    <div class="page-hero">
+      <div class="page-hero__inner">
+        <span class="page-hero__label">The Word</span>
+        <h1 class="page-hero__title">Messages That Set You Free</h1>
+        <p class="page-hero__subtitle">
+          Every message is available to watch, listen and share &mdash; anytime, anywhere.
+        </p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+
+        <!-- Search + Filters -->
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap: 16px; margin-bottom: var(--space-10);" class="reveal">
+          <div class="search-bar">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="text" id="sermon-search" placeholder="Search sermons..." />
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap: 8px;">
+            <button class="filter-btn filter-active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="faith">Faith</button>
+            <button class="filter-btn" data-filter="breakthrough">Breakthrough</button>
+            <button class="filter-btn" data-filter="purpose">Purpose</button>
+            <button class="filter-btn" data-filter="family">Family</button>
+          </div>
+        </div>
+
+        <!-- Featured -->
+        <div class="reveal" style="background: var(--color-primary); border-radius: var(--radius-2xl); overflow: hidden; display: grid; grid-template-columns: 1fr; margin-bottom: var(--space-12);">
+          <div style="aspect-ratio: 16/9; background: var(--color-primary-dark); position: relative; overflow: hidden;">
+            <video src="assets/videos/video-1.mp4" autoplay muted loop playsinline style="width:100%; height:100%; object-fit:cover;"></video>
+          </div>
+          <div style="padding: var(--space-8) var(--space-6); color: white;">
+            <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-accent-3); display: block; margin-bottom: 12px;">Featured Sunday</span>
+            <h2 style="color: white; margin-bottom: 12px; line-height: 1.2;">A Powerful Time in God's Presence</h2>
+            <p style="color: rgba(255,255,255,0.65); font-size: 14px; margin-bottom: 24px;">Dr. Sola Fola-Alade · Sunday Service · 45 min</p>
+            <p style="color: rgba(255,255,255,0.75); font-size: 16px; line-height: 1.7; margin-bottom: 24px;">
+              Amazing worship and an excellent word delivered &mdash; revelation, conviction and breakthrough in one gathering.
+            </p>
+            <div style="display:flex; flex-wrap: wrap; gap: 10px;">
+              <a href="#" class="btn btn--white btn--sm">▶ Watch Now</a>
+              <a href="#" class="btn btn--ghost btn--sm">Share</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sermon grid -->
+        <div class="grid grid-3 reveal" data-category="all">
+
+          <div class="sermon-card" data-category="faith">
+            <div class="sermon-card__thumb">
+              <video src="assets/videos/video-1.mp4" muted playsinline preload="metadata"></video>
+              <div class="sermon-card__play"><div class="sermon-card__play-btn"><svg width="18" height="18" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg></div></div>
+            </div>
+            <div class="sermon-card__body">
+              <div class="sermon-card__series">Sunday Worship</div>
+              <div class="sermon-card__title">A Powerful Time in God's Presence</div>
+              <div class="sermon-card__speaker">Dr. Sola Fola-Alade · Recent</div>
+            </div>
+          </div>
+
+          <div class="sermon-card" data-category="purpose">
+            <div class="sermon-card__thumb">
+              <img src="assets/pastors/pastor-2.jpg" alt="Sermon: Discipline" />
+              <div class="sermon-card__play"><div class="sermon-card__play-btn"><svg width="18" height="18" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg></div></div>
+            </div>
+            <div class="sermon-card__body">
+              <div class="sermon-card__series">Sermon Recap</div>
+              <div class="sermon-card__title">Discipline: The Bridge Between Goals &amp; Reality</div>
+              <div class="sermon-card__speaker">Dr. Sola Fola-Alade · Sunday</div>
+            </div>
+          </div>
+
+          <div class="sermon-card" data-category="breakthrough">
+            <div class="sermon-card__thumb">
+              <img src="assets/pastors/pastor-1.jpg" alt="Lagos Breakthrough Night" />
+              <div class="sermon-card__play"><div class="sermon-card__play-btn"><svg width="18" height="18" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg></div></div>
+            </div>
+            <div class="sermon-card__body">
+              <div class="sermon-card__series">Breakthrough Night</div>
+              <div class="sermon-card__title">Lagos Breakthrough Night</div>
+              <div class="sermon-card__speaker">Dr. Sola Fola-Alade</div>
+            </div>
+          </div>
+
+          <div class="sermon-card" data-category="family">
+            <div class="sermon-card__thumb">
+              <video src="assets/videos/video-2.mp4" muted playsinline preload="metadata"></video>
+              <div class="sermon-card__play"><div class="sermon-card__play-btn"><svg width="18" height="18" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg></div></div>
+            </div>
+            <div class="sermon-card__body">
+              <div class="sermon-card__series">Outreach</div>
+              <div class="sermon-card__title">Outreach Day Highlights</div>
+              <div class="sermon-card__speaker">TLC Lagos Volunteers</div>
+            </div>
+          </div>
+
+          <div class="sermon-card" data-category="purpose">
+            <div class="sermon-card__thumb">
+              <img src="assets/images/service-3.jpg" alt="Sermon" />
+              <div class="sermon-card__play"><div class="sermon-card__play-btn"><svg width="18" height="18" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg></div></div>
+            </div>
+            <div class="sermon-card__body">
+              <div class="sermon-card__series">Power Sunday</div>
+              <div class="sermon-card__title">Walking in Spiritual Amplification</div>
+              <div class="sermon-card__speaker">Dr. Sola Fola-Alade</div>
+            </div>
+          </div>
+
+          <div class="sermon-card" data-category="faith">
+            <div class="sermon-card__thumb">
+              <img src="assets/images/service-5.jpg" alt="Sermon" />
+              <div class="sermon-card__play"><div class="sermon-card__play-btn"><svg width="18" height="18" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg></div></div>
+            </div>
+            <div class="sermon-card__body">
+              <div class="sermon-card__series">Sunday Teaching</div>
+              <div class="sermon-card__title">Going Into Solitude</div>
+              <div class="sermon-card__speaker">Dr. Sola Fola-Alade</div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-mount"></div>
+  <script src="js/partials.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

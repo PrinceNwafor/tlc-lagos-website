@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="Contact The Liberty Church Lagos. Send a message, request prayer, or get in touch with our team." />
+  <meta name="theme-color" content="#173A6B" />
+  <title>Contact — The Liberty Church Lagos</title>
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .contact-info-card {
+      display: flex;
+      gap: var(--space-4);
+      padding: var(--space-5);
+      background: white;
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--color-border-light);
+      align-items: center;
+      transition: all var(--transition-base);
+    }
+    .contact-info-card:hover { box-shadow: var(--shadow-md); }
+    .contact-info-card__icon {
+      width: 48px; height: 48px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(135deg, var(--color-accent-subtle), rgba(140,93,191,0.12));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+    .contact-info-card__label {
+      font-size: 11px; font-weight: 700; letter-spacing: 0.1em;
+      text-transform: uppercase; color: var(--color-muted);
+      margin-bottom: 2px;
+    }
+    .contact-info-card__value {
+      font-weight: 600; font-size: 15px; color: var(--color-primary);
+    }
+  </style>
+</head>
+<body data-active="contact">
+  <div id="nav-mount"></div>
+
+  <main>
+
+    <div class="page-hero">
+      <div class="page-hero__inner">
+        <span class="page-hero__label">Let's Connect</span>
+        <h1 class="page-hero__title">Get In Touch</h1>
+        <p class="page-hero__subtitle">
+          Have a question? Need prayer? Want to join a ministry? We'd love to hear from you.
+        </p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="two-col">
+
+          <div class="reveal">
+            <span class="section-header__label">Reach Us</span>
+            <h2 style="margin-bottom: 16px;">We're Here for You</h2>
+            <div class="divider-rainbow divider-rainbow--left"></div>
+            <p style="margin-bottom: 28px; font-size: 16px; line-height: 1.8; color: var(--color-text-soft);">
+              Whether you're new to faith, looking for a church home or simply curious &mdash;
+              there is no question too small. Our team responds within 24-48 hours.
+            </p>
+
+            <div style="display:flex; flex-direction:column; gap: var(--space-3);">
+              <div class="contact-info-card">
+                <div class="contact-info-card__icon">📍</div>
+                <div>
+                  <div class="contact-info-card__label">Location</div>
+                  <div class="contact-info-card__value">Lagos, Nigeria<br><span style="font-size: 13px; color: var(--color-muted); font-weight: 400;">Venue updates on Instagram</span></div>
+                </div>
+              </div>
+              <div class="contact-info-card">
+                <div class="contact-info-card__icon">✉️</div>
+                <div>
+                  <div class="contact-info-card__label">Email</div>
+                  <div class="contact-info-card__value">info@thelibertychurchlondon.com</div>
+                </div>
+              </div>
+              <div class="contact-info-card">
+                <div class="contact-info-card__icon">📱</div>
+                <div>
+                  <div class="contact-info-card__label">Instagram</div>
+                  <div class="contact-info-card__value"><a href="https://www.instagram.com/tlchurchlondon" target="_blank" rel="noopener" style="color: inherit;">@tlchurchlondon</a></div>
+                </div>
+              </div>
+              <div class="contact-info-card">
+                <div class="contact-info-card__icon">📺</div>
+                <div>
+                  <div class="contact-info-card__label">YouTube</div>
+                  <div class="contact-info-card__value"><a href="https://www.youtube.com/@TheLibertyChurchLondon" target="_blank" rel="noopener" style="color: inherit;">The Liberty Church Global</a></div>
+                </div>
+              </div>
+              <div class="contact-info-card">
+                <div class="contact-info-card__icon">🕙</div>
+                <div>
+                  <div class="contact-info-card__label">Sunday Service</div>
+                  <div class="contact-info-card__value">10:00am WAT</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="prayer" class="contact-form-wrap">
+            <h3 style="margin-bottom: 8px;">Send Us a Message</h3>
+            <p style="font-size: 14px; color: var(--color-muted); margin-bottom: 24px;">Or use this form to request prayer.</p>
+            <form id="contact-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="c-fname">First Name</label>
+                  <input type="text" id="c-fname" class="form-input" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="c-lname">Last Name</label>
+                  <input type="text" id="c-lname" class="form-input" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="c-email">Email</label>
+                <input type="email" id="c-email" class="form-input" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="c-topic">I'm getting in touch about</label>
+                <select id="c-topic" class="form-select">
+                  <option>General enquiry</option>
+                  <option>Prayer request</option>
+                  <option>Joining a ministry</option>
+                  <option>Planning a visit</option>
+                  <option>Giving / Partnership</option>
+                  <option>Pastoral support</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="c-message">Message</label>
+                <textarea id="c-message" class="form-textarea" placeholder="Tell us how we can help..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary btn--full btn--lg">Send Message →</button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-mount"></div>
+  <script src="js/partials.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
